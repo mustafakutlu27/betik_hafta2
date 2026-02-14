@@ -1,0 +1,91 @@
+dizi = ['gulsenem','nasiba','guncha','huseyin']
+
+for i in range (len(dizi)):
+    print(i)
+    print(dizi[i])
+
+
+-----------------------------------------------------------------
+
+import random
+
+for i in range(10):
+    r = random.random()
+    print(r)
+    if r>0.5:
+        print('tura')
+    else:
+        print('yazı')
+
+
+
+-----------------------------------------------------------------
+
+
+
+import random
+sayac_yazı=0
+sayac_tura=0
+for i in range(10):
+    r = random.random()
+    print(r)
+    if r>0.5:
+        sayac_tura+=1
+
+    else:
+        sayac_yazı+=1
+        print('yazi sayisi:',sayac_yazı)
+        print('tura sayisi:',sayac_tura)
+
+
+
+
+
+-----------------------------------------------------------------
+
+
+
+
+
+dizi = ['gulsenem','nasiba','guncha','huseyin']
+try:
+    sayac=0
+    while True:
+        print(dizi[sayac])
+        sayac +=1
+except:
+    print(sayac)
+
+
+
+----------------------------------------------------------------
+
+
+
+
+dizi = ['gulsenem','nasiba','guncha','huseyin']
+def veli (sist):
+try:
+    sayac=0
+    while True:
+         print(sist[sayac])
+         sayac +=1
+except:
+    pass
+    return sayac
+    print(sayac)
+a=veli (dizi)
+print(type(a))
+
+
+
+-----------------------------------------------------------------
+
+
+
+
+def tekil (deger):
+    if deger%2== 0:
+        print('cift')
+    else:
+        print('tek')
